@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+.env.*
+
+# Keep example environment file
+!.env.example
+
+# IDE files
+.idea/
+.vscode/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+data/credits.csv
+data/keywords.csv
+data/movies_metadata.csv
